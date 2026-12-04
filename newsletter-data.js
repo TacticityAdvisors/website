@@ -32,7 +32,7 @@ const newsletterArticles = [
     id: "asca-accredited-testing-laboratory-verification",
     title: "ASCA-Accredited Testing Laboratories: How to Verify Status Before Your FDA Submission",
     image: "assets/newsletter/asca-accredited-testing-laboratory-verification.jpg",
-    date: "2026-11-25",
+    date: "2026-12-04",
     seoTitle: "ASCA-Accredited Testing Labs: Verify Before FDA Submission",
     metaDescription: "What FDA ASCA accreditation covers, why FDA withdraws it, and a seven-step process to verify a testing laboratory's status and scope before your FDA submission.",
     summary: "FDA alone grants ASCA Accreditation, it covers only the tests in a laboratory's approved scope, and FDA can withdraw it at any time. This guide explains the three credentials that sound alike, common misconceptions, why accreditation is withdrawn, and a seven-step process to verify a laboratory before you sign and before you submit.",
