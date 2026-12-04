@@ -188,6 +188,19 @@ html[data-theme="dark"] .nl-art { --nl-box: #1c4535; }
 .nl-art .article-callout strong, .nl-art .article-table-wrap strong { color: var(--on-alpine); font-weight: 500; }
 .nl-art .article-callout a, .nl-art .article-table-wrap a { color: var(--sage); }
 
+/* ═══ Flowcharts inside articles: inline SVG on the alpine box ═══ */
+.nl-art .article-flow {
+  background: var(--nl-box); border-top: 2px solid var(--sage);
+  padding: 28px 32px; margin: 2rem 0; color: var(--on-alpine);
+}
+.nl-art .article-flow .article-callout-label { margin-bottom: 20px; }
+.nl-art .flow-scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+.nl-art .flow-svg { display: block; width: 100%; max-width: 640px; height: auto; margin: 0 auto; }
+.nl-art .article-flow figcaption {
+  margin-top: 20px; font-family: var(--font-sans); font-size: 12px; letter-spacing: .04em; color: rgba(243,246,242,.7);
+}
+@media (max-width: 600px) { .nl-art .article-flow { padding: 24px 16px; } }
+
 /* ═══ Blurry green atmosphere: same per-section recipe as the front page ═══
    (the page header's wash comes from what-we-do.css) */
 .nl main > .nl-articles {
