@@ -175,6 +175,7 @@ def build():
             "{{IMAGE_URL}}": image_url,
             "{{H1}}": html.escape(a["title"]),
             "{{DATE_ISO}}": a["date"],
+            "{{DATE_MODIFIED}}": modified,
             "{{DATE_DISPLAY}}": display_date(a["date"]),
             "{{JSONLD}}": ld,
             "{{IMAGE_BLOCK}}": image_block,

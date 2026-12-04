@@ -21,6 +21,8 @@ Contact: contact@tacticityadvisors.com. To request a consultation, use the inqui
 - [Contact](https://tacticityadvisors.com/contact.html): Schedule an FDA regulatory consultation.
 
 ## Newsletter (articles)
+- [ASCA-accredited testing laboratory verification](https://tacticityadvisors.com/newsletter/asca-accredited-testing-laboratory-verification.html): How to verify an FDA ASCA testing laboratory's status and scope before an FDA submission.
+- [Saudi SFDA regulatory reliance for medical devices](https://tacticityadvisors.com/newsletter/saudi-sfda-regulatory-reliance-medical-devices.html): Using existing FDA, EU, UK, Canada, TGA or PMDA approvals under the SFDA's MDS-G-030 Reliance Approach.
 - [FDA to Australia market entry strategy](https://tacticityadvisors.com/newsletter/fda-to-australia-market-entry-strategy.html): How existing FDA evidence may support a TGA application in Australia.
 - [Your first market: FDA vs EU MDR](https://tacticityadvisors.com/newsletter/your-first-market-fda-vs-eu-mdr.html): Comparing FDA and EU MDR as a first regulatory market.
 - [FDA 2026 human factors guidance update](https://tacticityadvisors.com/newsletter/fda-2026-human-factors-guidance-update.html): What changed in FDA's August 2026 Human Factors and Usability Engineering guidance.

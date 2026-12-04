@@ -29,6 +29,184 @@
 const newsletterArticles = [
 
   {
+    id: "asca-accredited-testing-laboratory-verification",
+    title: "ASCA-Accredited Testing Laboratories: How to Verify Status Before Your FDA Submission",
+    image: "assets/newsletter/asca-accredited-testing-laboratory-verification.jpg",
+    date: "2026-11-25",
+    seoTitle: "ASCA-Accredited Testing Labs: Verify Before FDA Submission",
+    metaDescription: "What FDA ASCA accreditation covers, why FDA withdraws it, and a seven-step process to verify a testing laboratory's status and scope before your FDA submission.",
+    summary: "FDA alone grants ASCA Accreditation, it covers only the tests in a laboratory's approved scope, and FDA can withdraw it at any time. This guide explains the three credentials that sound alike, common misconceptions, why accreditation is withdrawn, and a seven-step process to verify a laboratory before you sign and before you submit.",
+    content: `
+<p>What ASCA accreditation means, why FDA withdraws it, and how manufacturers can protect their submissions.</p>
+
+<div class="article-callout">
+  <span class="article-callout-label">In Short</span>
+  <p><strong>FDA alone grants ASCA Accreditation.</strong> It covers only the tests in a laboratory&rsquo;s approved scope, and FDA can withdraw it at any time.</p>
+  <p><strong>Verify your laboratory on FDA&rsquo;s public database</strong> before you sign a contract, and again before you submit.</p>
+</div>
+
+<h2><span class="num">01</span> What Is ASCA Accreditation?</h2>
+<p>The Accreditation Scheme for Conformity Assessment (ASCA) is a voluntary FDA program for medical device testing, set up under section 514(d) of the Federal Food, Drug, and Cosmetic Act.</p>
+<ul>
+  <li><strong>Who provides it:</strong> FDA grants ASCA Accreditation to testing laboratories. Before applying, a laboratory must be assessed by an ASCA-recognized accreditation body against ISO/IEC 17025 and FDA&rsquo;s ASCA specifications.</li>
+  <li><strong>Who can apply:</strong> Independent laboratories, including those outside the US, and manufacturers&rsquo; in-house laboratories.</li>
+  <li><strong>What it covers:</strong> Specific FDA-recognized standards and test methods, such as those for Basic Safety and Essential Performance and for Biocompatibility.</li>
+  <li><strong>Why it matters to you:</strong> When testing falls within a laboratory&rsquo;s ASCA scope, FDA generally relies on the results without asking for more information on conformance to the standard. That means fewer review questions, and more confidence early in development that your testing will meet FDA expectations.</li>
+</ul>
+
+<h3>Key Terms</h3>
+<ul>
+  <li><strong>Premarket submission:</strong> Your application to FDA, such as a 510(k), De Novo or PMA.</li>
+  <li><strong>ASCA scope:</strong> The exact tests a laboratory is accredited for.</li>
+  <li><strong>ASCA Summary Test Report:</strong> A short results report that generally lets you submit without the full test report.</li>
+  <li><strong>Declaration of Conformity:</strong> Your statement that the device meets a recognized standard.</li>
+</ul>
+
+<h2><span class="num">02</span> Distinguishing the Three Credentials</h2>
+<p>Three credentials sound alike, but only one comes from FDA. The path to ASCA status has two steps and one FDA decision:</p>
+<div class="article-table-wrap">
+<table>
+  <tr><th>Stage</th><th>What It Means</th></tr>
+  <tr><td>1. Assessment</td><td>ISO/IEC 17025 accreditation plus the ASCA specifications, checked by an ASCA-recognized accreditation body. On its own, this does not make a laboratory ASCA-accredited.</td></tr>
+  <tr><td>2. Application</td><td>The laboratory applies to FDA as a separate step.</td></tr>
+  <tr><td>FDA decision</td><td>If FDA grants accreditation, the laboratory appears on FDA&rsquo;s public list and its reports are valid within its scope. If FDA does not, the laboratory holds only ISO/IEC 17025 accreditation or an assessment.</td></tr>
+  <tr><td>Withdrawal</td><td>If an FDA audit finds gaps, FDA can withdraw accreditation, and the laboratory&rsquo;s reports are no longer accepted under ASCA.</td></tr>
+</table>
+</div>
+<p>Think of a passport. Your identity documents (ISO/IEC 17025) and the check at the application center (ASCA assessment) are necessary, but only the government (FDA) issues the passport, and it can cancel it.</p>
+
+<div class="article-callout">
+  <span class="article-callout-label">The Key Point</span>
+  <p><strong>Only a laboratory with FDA ASCA Accreditation can issue an ASCA Summary Test Report, and only for the tests listed in its scope.</strong></p>
+  <p>So if a laboratory calls itself &ldquo;ASCA-certified&rdquo; or &ldquo;FDA-approved&rdquo;, ask exactly what status it holds and who issued it.</p>
+</div>
+
+<h2><span class="num">03</span> Common Misconceptions</h2>
+<div class="article-table-wrap">
+<table>
+  <tr><th>Myth</th><th>Fact</th></tr>
+  <tr><td>&ldquo;An ASCA laboratory is accredited for everything it tests.&rdquo;</td><td>Accreditation covers only the standards and methods in its approved scope.</td></tr>
+  <tr><td>&ldquo;ASCA testing means my device is FDA-cleared.&rdquo;</td><td>ASCA is not approval or clearance; the manufacturer must still demonstrate safety and performance.</td></tr>
+  <tr><td>&ldquo;A non-ASCA report is useless.&rdquo;</td><td>It can still support a submission; it does not, however, receive ASCA treatment.</td></tr>
+</table>
+</div>
+
+<h2><span class="num">04</span> What Can Go Wrong</h2>
+<ul>
+  <li><strong>Delay:</strong> FDA asks for more data, and your report may lose ASCA treatment.</li>
+  <li><strong>Wasted cost:</strong> You pay for ASCA benefits you never receive.</li>
+  <li><strong>Extra work:</strong> Out-of-scope or withdrawn tests need further support.</li>
+</ul>
+
+<h3>Warning Signs</h3>
+<p>Pause before signing if you notice any of these:</p>
+<ul>
+  <li>An &ldquo;ASCA-certified&rdquo; claim with no FDA ASCA lab ID</li>
+  <li>Not on FDA&rsquo;s accredited list, or listed as withdrawn</li>
+  <li>A vague or outdated scope document</li>
+  <li>Reluctance to share raw data or subcontracting plans</li>
+  <li>ASCA benefits promised for every test, even out-of-scope ones</li>
+</ul>
+
+<h2><span class="num">05</span> When FDA Refuses or Withdraws Accreditation</h2>
+<p><strong>Laboratory accreditation is not permanent.</strong> <a href="https://www.fda.gov/medical-devices/division-standards-and-conformity-assessment/testing-laboratories-how-participate-asca" target="_blank" rel="noopener">In September 2025</a>, FDA withdrew ASCA Accreditation from several laboratories following audits, in some cases citing data-integrity concerns, and stopped accepting their ASCA Summary Test Reports. Further FDA-initiated withdrawals followed in January and May 2026.</p>
+<p>FDA aims to decide on applications within 60 days, and its decision is discretionary. Applications typically stall when the requested scope does not match the scope issued by the accreditation body, when the application is incomplete, or when the laboratory does not answer FDA&rsquo;s questions within 90 days, in which case FDA treats the application as withdrawn.</p>
+<p>FDA&rsquo;s <a href="https://www.fda.gov/media/182017/download" target="_blank" rel="noopener">draft ASCA program guidance</a> lists the usual grounds for withdrawal:</p>
+<ul>
+  <li>Data-integrity concerns or fraudulent activity</li>
+  <li>Presenting out-of-scope tests as ASCA testing</li>
+  <li>Repeated failure to correct nonconformities</li>
+  <li>Failure to notify FDA of changes, as the laboratory agreed to do</li>
+  <li>Loss of ISO/IEC 17025 accreditation or of key competent staff</li>
+</ul>
+<p>Voluntary withdrawals are different. They are usually business decisions, such as closing or relocating a laboratory.</p>
+
+<h2><span class="num">06</span> Where to Track Laboratory Status</h2>
+<p>FDA publishes two lists. Bookmark both and check them before you sign, before you submit, and at regular intervals in between.</p>
+<ul>
+  <li><strong><a href="https://www.fda.gov/medical-devices/division-standards-and-conformity-assessment/asca-accredited-testing-laboratories" target="_blank" rel="noopener">ASCA-Accredited Testing Laboratories</a>:</strong> Current laboratories and the exact scope of each.</li>
+  <li><strong><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfStandards/withdrawn-asca-testing-laboratories.cfm" target="_blank" rel="noopener">Withdrawn ASCA Testing Laboratories</a>:</strong> Laboratories that have left the program, with the date and whether the withdrawal was voluntary or FDA-initiated.</li>
+</ul>
+
+<h2><span class="num">07</span> A Seven-Step Laboratory Verification Process</h2>
+<p>Get every answer in writing and keep it on file.</p>
+<div class="article-table-wrap">
+<table>
+  <tr><th>Step</th><th>What to Do</th><th>Ask the Laboratory</th></tr>
+  <tr><td>1. Confirm FDA status</td><td>Check the <a href="https://www.fda.gov/medical-devices/division-standards-and-conformity-assessment/asca-accredited-testing-laboratories" target="_blank" rel="noopener">FDA ASCA list</a>, not the brochure.</td><td>&ldquo;What is your FDA ASCA lab ID?&rdquo;</td></tr>
+  <tr><td>2. Match the scope</td><td>Your exact standard and test method must be listed.</td><td>&ldquo;Is every test within your scope?&rdquo;</td></tr>
+  <tr><td>3. Collect documents</td><td>ISO/IEC 17025 certificate, ASCA scope and proof of FDA accreditation.</td><td>&mdash;</td></tr>
+  <tr><td>4. Check data integrity</td><td>Look for traceable raw data, documented deviations and calibration records.</td><td>&ldquo;How do you record failed or repeated tests?&rdquo;</td></tr>
+  <tr><td>5. Confirm deliverables</td><td>The laboratory supplies the Summary Test Report and full results; you prepare the Declaration of Conformity.</td><td>&mdash;</td></tr>
+  <tr><td>6. Review subcontracting</td><td>Non-ASCA subcontractors are allowed for Basic Safety, but only ASCA laboratories for Biocompatibility.</td><td>&ldquo;Will any testing be subcontracted?&rdquo;</td></tr>
+  <tr><td>7. Re-verify before submitting</td><td>Status can change.</td><td>&ldquo;Will you tell us if your status or scope changes?&rdquo;</td></tr>
+</table>
+</div>
+
+<h3>Three Checks Before a Laboratory&rsquo;s Reports Carry ASCA Weight</h3>
+<div class="article-table-wrap">
+<table>
+  <tr><th>Check</th><th>If the Answer Is No</th></tr>
+  <tr><td>1. Is the laboratory listed by FDA?</td><td><strong>Not ASCA-accredited:</strong> the report may help, but without ASCA treatment.</td></tr>
+  <tr><td>2. Is the test in its ASCA scope?</td><td><strong>Out of scope:</strong> that test gets no ASCA treatment.</td></tr>
+  <tr><td>3. Is data integrity sound?</td><td><strong>Pause before signing:</strong> close gaps in raw data, deviations and subcontracting first.</td></tr>
+</table>
+</div>
+<p>If all three answers are yes, sign the agreement, then re-check before you submit. A &ldquo;no&rdquo; need not end the relationship, but it changes what the report can do for you.</p>
+
+<h2><span class="num">08</span> Already Using a Laboratory?</h2>
+<p>Review your existing evidence before relying on it:</p>
+<ul class="article-checklist">
+  <li>Check the laboratory&rsquo;s status and scope at the time of testing.</li>
+  <li>Gather the certificates and scope documents.</li>
+  <li>Confirm the Summary Test Report and Declaration of Conformity are in place.</li>
+  <li>If accreditation was withdrawn, seek regulatory advice before submitting.</li>
+</ul>
+
+<h2><span class="num">09</span> If Accreditation Is Withdrawn During Your Engagement</h2>
+<ul>
+  <li><strong>New testing loses ASCA status:</strong> Tests run after withdrawal cannot be presented as ASCA testing, and you cannot submit an ASCA Declaration of Conformity for them.</li>
+  <li><strong>Existing reports may be affected:</strong> For FDA-initiated withdrawals, FDA has said it will no longer accept the laboratory&rsquo;s ASCA Summary Test Reports.</li>
+  <li><strong>You still have a route:</strong> You can submit a standard Declaration of Conformity, but expect FDA to ask for supporting documentation such as complete test reports.</li>
+  <li><strong>Cleared devices may be reviewed:</strong> Depending on why the laboratory was withdrawn, FDA may follow up on devices already on the market.</li>
+</ul>
+
+<div class="article-callout">
+  <span class="article-callout-label">Protect Yourself Before Testing Starts</span>
+  <p>FDA suggests including a contract clause that requires the laboratory to tell you promptly if its accreditation is suspended or withdrawn.</p>
+</div>
+
+<h2><span class="num">10</span> Conclusion</h2>
+<p>ASCA helps only when the laboratory&rsquo;s status, scope and data hold up, and due diligence stays with you, not your testing vendor.</p>
+<p><strong>Before you sign, verify the accreditation. Before you accept a report, verify the scope. Before you submit, verify the integrity.</strong></p>
+
+<div class="article-callout">
+  <span class="article-callout-label">Need a Second Opinion?</span>
+  <p>Tacticity Advisors reviews a laboratory&rsquo;s certificates and scope against your test plan, so you know what qualifies before you sign.</p>
+  <p><a href="/contact.html">Request a laboratory verification review</a></p>
+</div>
+
+<h2><span class="num">11</span> Official FDA References</h2>
+<ul class="article-sources">
+  <li><a href="https://www.fda.gov/medical-devices/division-standards-and-conformity-assessment/accreditation-scheme-conformity-assessment-asca" target="_blank" rel="noopener">FDA &mdash; Accreditation Scheme for Conformity Assessment (ASCA)</a></li>
+  <li><a href="https://www.fda.gov/medical-devices/division-standards-and-conformity-assessment/manufacturers-how-participate-asca" target="_blank" rel="noopener">FDA &mdash; Manufacturers: How to Participate in ASCA</a></li>
+  <li><a href="https://www.fda.gov/medical-devices/division-standards-and-conformity-assessment/testing-laboratories-how-participate-asca" target="_blank" rel="noopener">FDA &mdash; Testing Laboratories: How to Participate in ASCA</a></li>
+  <li><a href="https://www.fda.gov/medical-devices/division-standards-and-conformity-assessment/asca-accredited-testing-laboratories" target="_blank" rel="noopener">FDA &mdash; ASCA-Accredited Testing Laboratories</a></li>
+  <li><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfStandards/withdrawn-asca-testing-laboratories.cfm" target="_blank" rel="noopener">FDA &mdash; Withdrawn ASCA Testing Laboratories</a></li>
+  <li><a href="https://www.fda.gov/media/182017/download" target="_blank" rel="noopener">FDA &mdash; The ASCA Program: Draft Guidance (September 2024)</a></li>
+</ul>
+
+<p><em><strong>Regulatory note:</strong> This article is intended for regulatory information and discussion. Manufacturers should consult current FDA requirements and verify a laboratory&rsquo;s ASCA status and scope directly with FDA before relying on its test reports.</em></p>
+
+<div class="article-closing">
+  Regulatory Strategy is Product Strategy.
+  <span class="tagline">Better Evidence. Safer Devices. A Healthier Tomorrow.</span>
+</div>
+
+    `
+  },
+
+  {
     id: "saudi-sfda-regulatory-reliance-medical-devices",
     title: "Regulatory Reliance in Saudi Arabia: An Opportunity for Medical Device Manufacturers to Rethink Market Entry",
     image: "assets/newsletter/saudi-sfda-regulatory-reliance-medical-devices.jpg",
