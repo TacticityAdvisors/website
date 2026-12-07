@@ -58,7 +58,7 @@ window.CAREERS_OPENINGS = [
         text: 'Full-time role | Office in Balewadi, Pune'
       }
     ],
-    open: true
+    open: false
   },
 
   {
@@ -135,7 +135,7 @@ window.CAREERS_OPENINGS = [
         text: '6-month internship | Office in Balewadi, Pune'
       }
     ],
-    open: true
+    open: false
   },
 
   {
@@ -212,7 +212,7 @@ window.CAREERS_OPENINGS = [
         text: 'Add a link to your GitHub, Kaggle or project portfolio in the application form.'
       }
     ],
-    open: true
+    open: false
   },
 
   {
@@ -254,7 +254,7 @@ window.CAREERS_OPENINGS = [
         text: 'Add a link to your GitHub or portfolio in the application form.'
       }
     ],
-    open: true
+    open: false
   },
 
   {
